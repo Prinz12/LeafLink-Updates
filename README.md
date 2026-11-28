@@ -1,5 +1,9 @@
 # LeafLink Updates
 
+## RTOS-Flottenfirmware 4.2.67
+
+Die Firmware verbessert den Wechsel zwischen WLAN-Zugangspunkten, die erneute IP-Vergabe und die OTA-Weiterleitung im Leaf-Mesh. In der LeafLink-App ist sie unter **Firmware-Updates → Version prüfen** erhältlich. [RTOS 4.2.67 und Hinweise zur Kompatibilität](https://github.com/Prinz12/LeafLink-Updates/releases/tag/rtos-ab-v4.2.67)
+
 ## Android-App 4.2.14 und RTOS-Flottenfirmware 4.2.63
 
 Die App zeigt Filterlaufzeiten und Wartungsintervalle gekoppelter RTOS-Lüfter wieder an. Die Lüfterfirmware kann bei einem Ausfall des direkten Partnertakts einen dritten Lüfter als Vermittler nutzen. Die Firmwarehinweise beschreiben die Rückkehr zum Direktfunk und die Speicherung der Wartungszähler. [Android-App 4.2.14](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.14) · [RTOS 4.2.63](https://github.com/Prinz12/LeafLink-Updates/releases/tag/rtos-ab-v4.2.63)
