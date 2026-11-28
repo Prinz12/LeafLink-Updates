@@ -1,5 +1,9 @@
 # LeafLink Updates
 
+## Android-App 4.2.19 und RTOS-Flottenfirmware 4.2.71
+
+App und Lüfter können unterbrochene Firmwareübertragungen nach Rückkehr des WLANs am letzten vollständig geschriebenen Flash-Sektor fortsetzen. Die Funktion steht für nachfolgende Updates bereit, sobald der Lüfter die neue Firmware ausführt. [Android 4.2.19](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.19) · [RTOS 4.2.71](https://github.com/Prinz12/LeafLink-Updates/releases/tag/rtos-ab-v4.2.71)
+
 ## RTOS-Flottenfirmware 4.2.67
 
 Die Firmware verbessert den Wechsel zwischen WLAN-Zugangspunkten, die erneute IP-Vergabe und die OTA-Weiterleitung im Leaf-Mesh. In der LeafLink-App ist sie unter **Firmware-Updates → Version prüfen** erhältlich. [RTOS 4.2.67 und Hinweise zur Kompatibilität](https://github.com/Prinz12/LeafLink-Updates/releases/tag/rtos-ab-v4.2.67)

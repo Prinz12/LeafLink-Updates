@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "version": "4.2.71",
+  "display_version": "LeafLink RTOS 4.2.71",
+  "release_date": "2026-11-29",
+  "channel": "stable-rtos-ab",
+  "target": "esp8266-esp12f-4mb",
+  "profile": "hardware",
+  "layout": 2,
+  "requires_boot_layout": 2,
+  "image_sha256": "f6eb8cb3387991aac9140b15b62553417736d510cbf205c35af9a6da43acc839",
+  "firmware": {
+    "file": "firmware.bin",
+    "size": 929428,
+    "sha256": "ac87d4631ba5f9f042c92cf655337a063b300d996ecc852d6f05620e7069371f",
+    "url": "https://github.com/Prinz12/LeafLink-Updates/releases/download/rtos-ab-v4.2.71/firmware.bin"
+  },
+  "rtos_scope": "fleet",
+  "source_image_sha256": "80efafdb5241171f3e940ead93f34091c9d67573befbfaa068c227f7e5632ca0"
+}
