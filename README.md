@@ -1,5 +1,9 @@
 # LeafLink Updates
 
+## Android-App 4.2.20
+
+LeafLink liest Lüftungsgruppennamen direkt von kompatiblen Lüftern und prüft bei einer Umbenennung die Speicherung je Gerät. Die Netzwerkübersicht bündelt Antwortzeiten und WLAN-Empfang in einem Netzwerktest. Das Update ist in LeafLink unter **App-Updates** erhältlich. [Android 4.2.20](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.20)
+
 ## Android-App 4.2.19 und RTOS-Flottenfirmware 4.2.71
 
 App und Lüfter können unterbrochene Firmwareübertragungen nach Rückkehr des WLANs am letzten vollständig geschriebenen Flash-Sektor fortsetzen. Die Funktion steht für nachfolgende Updates bereit, sobald der Lüfter die neue Firmware ausführt. [Android 4.2.19](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.19) · [RTOS 4.2.71](https://github.com/Prinz12/LeafLink-Updates/releases/tag/rtos-ab-v4.2.71)
