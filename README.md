@@ -1,5 +1,9 @@
 # LeafLink Updates
 
+## Android-App 4.2.21
+
+Der Netzwerktest zeigt den WLAN-Empfang direkt mit dem Router verbundener Lüfter in dBm. Bei Repeatern zeigt er die Funkverbindung und kennzeichnet eine angeforderte Router-Suche. Die letzten Messwerte bleiben sichtbar. Das Update ist in LeafLink unter **App-Updates** erhältlich. [Android 4.2.21](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.21)
+
 ## Android-App 4.2.20
 
 LeafLink liest Lüftungsgruppennamen direkt von kompatiblen Lüftern und prüft bei einer Umbenennung die Speicherung je Gerät. Die Netzwerkübersicht bündelt Antwortzeiten und WLAN-Empfang in einem Netzwerktest. Das Update ist in LeafLink unter **App-Updates** erhältlich. [Android 4.2.20](https://github.com/Prinz12/LeafLink-Updates/releases/tag/app-dual-v4.2.20)
