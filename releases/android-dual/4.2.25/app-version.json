@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "channel": "android-dual",
+  "version_name": "4.2.25",
+  "version_code": 120,
+  "package_name": "de.prinz.leaflink",
+  "min_sdk": 28,
+  "release_date": "2026-12-02",
+  "apk": {
+    "file": "LeafLink-4.2.25.apk",
+    "size": 4437646,
+    "sha256": "8d544b965e624dee10c9e950a51b24d349e10c27f431dbe3754978c558dd656e",
+    "signer_sha256": "66d08f0bf3ec06891fda6df9bfa7ce7f9a1016514a2f8e1169610639039b42fe",
+    "url": "https://github.com/Prinz12/LeafLink-Updates/releases/download/app-dual-v4.2.25/LeafLink-4.2.25.apk"
+  }
+}
